@@ -302,8 +302,9 @@ export default function Portfolio() {
             <span className="hero-title-mask"><span className="hero-title-line hero-title-line--experiences red-word">EXPERIENCES.</span></span>
           </h1>
           <p className="hero-lede">
-            I&apos;m Ankan — a full-stack developer working at the intersection of
-            <strong> Java, React and Generative AI.</strong> I turn complex ideas into useful, considered software.
+            I&apos;m Ankan — a full-stack developer building scalable application systems and AI-powered products with
+            <strong> Java, Spring Boot, and React.</strong> I also integrate Generative </strong> AI into real-world products,
+turning complex ideas into practical, intelligent software.
           </p>
           <div className="hero-actions">
             <a className="button button-red" href="#work">EXPLORE MY WORK <ArrowUpRight size={17} /></a>
