@@ -303,7 +303,7 @@ export default function Portfolio() {
           </h1>
           <p className="hero-lede">
             I&apos;m Ankan — a full-stack developer building scalable application systems and AI-powered products with
-            <strong> Java, Spring Boot, and React.</strong> I also integrate Generative </strong> AI into real-world products,
+            <strong> Java, Spring Boot, and React.</strong> I also integrate Generative <strong> AI</strong> into real-world products,
 turning complex ideas into practical, intelligent software.
           </p>
           <div className="hero-actions">
